@@ -17,13 +17,13 @@
     "package:vscode": "node build.ts && mkdir -p dist && cd vscode && bunx @vscode/vsce package --allow-missing-repository --no-rewrite-relative-links --out ../dist/madoe-$npm_package_version.vsix"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/tap-runner": "^10.1.1",
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2006",
-    "typescript": "^7.0.2"
+    "@stryker-mutator/core": "^10.2.0",
+    "@stryker-mutator/tap-runner": "^10.2.0",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "glob": "^14.0.4",
